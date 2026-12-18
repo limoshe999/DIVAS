@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DIVAS - Преводи и легализация</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/webp" href="images/logo2.webp">
+  </head>
+  <body>
+    <div class="bg-success-subtle py-2 d-none d-lg-block border-bottom">
+      <div class="container-xxl px-3 px-xl-4 d-flex justify-content-between align-items-center small">
+        <div class="d-flex align-items-center gap-4">
+          <a href="#" class="d-flex align-items-center gap-2 text-dark text-decoration-none">
+            <i class="bi bi-telephone-fill text-success"></i>
+            <span>0700 13 009</span>
+          </a>
+
+          <a href="#" class="d-flex align-items-center gap-2 text-dark text-decoration-none">
+            <i class="bi bi-envelope-fill text-success"></i>
+            <span>divasvarna@abv.bg</span>
+          </a>
+        </div>
+        <div class="d-inline-flex align-items-center bg-light border border-success rounded-pill px-1 py-0 gap-1">
+          <i class="bi bi-globe2 text-success ms-1 small"></i>
+          <a href="#" class="btn btn-sm rounded-pill px-2 py-0 text-muted border-0 small">EN</a>
+          <a href="#" class="btn btn-sm rounded-pill px-2 py-0 btn-success text-white fw-semibold shadow-sm small">BG</a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg border-bottom py-1">
+      <div class="container-xxl px-3 px-xl-4">
+        <a class="navbar-brand me-3" href="index.html">
+          <img src="images/logo.webp" alt="DIVAS" width="170" class="img-fluid">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-lg-auto gap-lg-2 align-items-lg-center fs-5">
+            <li class="nav-item">
+              <a class="nav-link active fw-semibold text-success" aria-current="page" href="index.html">Начало</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="service.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Услуги
+              </a>
+              <ul class="dropdown-menu border-0 shadow rounded-3 p-2">
+                <li>
+                  <h6 class="dropdown-header text-success fw-bold">ПРЕВОДАЧЕСКИ УСЛУГИ</h6>
+                </li>
+                <li><a class="dropdown-item rounded-2" href="service.html">Писмени преводи</a></li>
+                <li><a class="dropdown-item rounded-2" href="service.html">Устни преводи</a></li>
+                <li><a class="dropdown-item rounded-2" href="service.html">Експресни преводи</a></li>
+                <li><a class="dropdown-item rounded-2" href="service.html">Специализирани преводи</a></li>
+                <li><a class="dropdown-item rounded-2" href="service.html">Редакция и корекция</a></li>
+                <li><hr class="dropdown-divider"></li>
+
+                <li>
+                  <h6 class="dropdown-header text-success fw-bold">ЗАВЕРКИ И ЛЕГАЛИЗАЦИЯ</h6>
+                </li>
+                <li><a class="dropdown-item rounded-2" href="service.html">Легализация на документи</a></li>
+                <li><a class="dropdown-item rounded-2" href="service.html">Нотариална заверка на превод</a></li>
+                <li><a class="dropdown-item rounded-2" href="service.html">Заверка с апостил</a></li>
+                <li><a class="dropdown-item rounded-2" href="service.html">Заверка на документи в посолство</a></li>
+                <li><hr class="dropdown-divider"></li>
+
+                <li>
+                  <a class="dropdown-item rounded-2 text-success fw-bold d-flex justify-content-between align-items-center" 
+                     href="service.html">Всички услуги</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="price.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Цени</a>
+              <ul class="dropdown-menu border-0 shadow rounded-3 p-2">
+                <li><h6 class="dropdown-header text-success fw-bold">ЦЕНИ ЗА ПРЕВОДИ</h6></li>
+                <li><a class="dropdown-item rounded-2" href="price.html#group1">Първа езикова група</a></li>
+                <li><a class="dropdown-item rounded-2" href="price.html#group2">Втора езикова група</a></li>
+                <li><a class="dropdown-item rounded-2" href="price.html#group3">Трета езикова група</a></li>
+                <li><a class="dropdown-item rounded-2" href="price.html#group4">Четвърта езикова група</a></li>
+                <li><hr class="dropdown-divider"></li>
+
+                <li><h6 class="dropdown-header text-success fw-bold">ЗАВЕРКИ И ЛЕГАЛИЗАЦИЯ</h6></li>
+                <li><a class="dropdown-item rounded-2" href="price.html#legalization">Цени за легализация</a></li>
+                <li><a class="dropdown-item rounded-2" href="price.html#certification">Цени за заверки</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="calculator.html">Калкулатор</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-nowrap" href="about.html">За нас</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Контакти</a>
+            </li>
+          </ul>
+          <button class="btn fs-4" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <i class="bi bi-search me-4"></i>
+          </button>
+          <a class="btn fw-bold px-3 py-2 text-white text-nowrap color-zaqvka" href="online-zayavka.html">
+            Онлайн заявка
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <i class="bi bi-search me-2"></i>
+            <h1 class="modal-title fs-5" id="exampleModalLabel">Търсене в сайта</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Какво търсите?" aria-label="Search">
+              <button class="btn btn-outline-success" type="submit">Търси</button>
+            </form>
+            <p class="text-muted small mt-3 mb-0">
+              Потърсете информация за преводи, легализация, заверки и цени.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="bg-success-subtle overflow-hidden">
+      <div class="container-xxl px-3 px-xl-4">
+        <div class="row align-items-center g-lg-0">
+          <div class="col-lg-6 py-5 position-relative z-1">
+            <h2 class="display-2 fw-bold lh-1 mb-4 colortext">Преводи и легализация<br> на документи</h2>
+            <p class="fs-5 fw-light mb-4 text-dark">
+              Професионални преводачески услуги на повече от 30 езика
+            </p>
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a class="btn text-white fw-bold px-4 py-3 rounded-5 color-zaqvka" href="service.html">
+                Разгледайте услугите
+              </a>
+              <a class="btn text-white fw-bold px-4 py-3 rounded-5 colortext2" href="online-zayavka.html">
+                Изпратете запитване
+              </a>
+            </div>
+
+            <div class="row g-2 pt-2 text-center me-lg-5">
+              <div class="col-12 col-sm-4 small">
+                <i class="bi bi-shield-check text-success fs-5 d-block mb-1"></i>
+                <p class="fw-bold text-success mb-0">Сигурност на документите</p>
+              </div>
+
+              <div class="col-12 col-sm-4 small">
+                <i class="bi bi-check-circle text-success fs-5 d-block mb-1"></i>
+                <p class="fw-bold text-success mb-0">Професионални преводи</p>
+              </div>
+
+              <div class="col-12 col-sm-4 small">
+                <i class="bi bi-clock-history text-success fs-5 d-block mb-1"></i>
+                <p class="fw-bold text-success mb-0">Спазване на сроковете</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 position-relative d-flex justify-content-center align-items-end pt-2 hero-image">
+            <div class="position-absolute rounded-circle circle1"></div>
+            <div class="position-absolute rounded-circle circle2"></div>
+            <img src="images/ladyDivas.webp" alt="DIVAS" class="img-fluid position-relative lady-image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="position-relative py-5 bgcolor">
+      <img src="images/line.webp" class="position-absolute top-0 start-0 translate-middle-y w-100" alt="">
+      <div class="container-xxl px-3 px-xl-4 position-relative">
+        <div class="text-center mb-4">
+          <h2 class="display-6 fw-bold text-dark mb-2">Нашите услуги</h2>
+        </div>
+ 
+        <div class="row g-3 g-lg-4 justify-content-center">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card border-0 rounded-4 shadow-sm h-100 p-3">
+              <div class="ratio ratio-16x9">
+                <img src="images/service1.webp" class="object-fit-cover rounded-2" alt="Писмени преводи">
+              </div>
+              <div class="card-body px-1 pb-1 d-flex flex-column">
+                <p class="fw-bold mb-3 fs-5">Писмени преводи</p>
+                <p class="mb-3">
+                  Извършваме писмени преводи на лични, бизнес, медицински и специализирани документи
+                  от и на различни езици.
+                </p>
+                <div class="text-end mt-auto">
+                  <a href="price.html" class="bg-danger-subtle text-dark rounded-2 px-2 py-1 fw-semibold text-decoration-none d-inline-block">
+                    Научете повече
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card border-0 rounded-4 shadow-sm h-100 p-3">
+              <div class="ratio ratio-16x9">
+                <img src="images/service2.webp" class="object-fit-cover rounded-2" alt="Устни преводи">
+              </div>
+              <div class="card-body px-1 pb-1 d-flex flex-column">
+                <p class="fw-bold mb-3 fs-5">Устни преводи</p>
+                <p class="mb-3">
+                  Предлагаме симултанен и консекутивен превод за бизнес срещи, конференции, обучения
+                  и международни мероприятия.
+                </p>
+                <div class="text-end mt-auto">
+                  <a href="price.html" class="bg-secondary-subtle text-dark rounded-2 px-2 py-1 fw-semibold text-decoration-none d-inline-block">
+                    Научете повече
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card border-0 rounded-4 shadow-sm h-100 p-3">
+              <div class="ratio ratio-16x9">
+                <img src="images/service3.webp" class="object-fit-cover rounded-2" alt="Експресен превод">
+              </div>
+              <div class="card-body px-1 pb-1 d-flex flex-column">
+                <p class="fw-bold mb-3 fs-5">Експресен превод</p>
+                <p class="mb-3">
+                  Предлагаме експресни преводи при кратки срокове и спешни заявки, с внимание
+                  към качеството и точността.
+                </p>
+                <div class="text-end mt-auto">
+                  <a href="price.html" class="bg-warning-subtle text-dark rounded-2 px-2 py-1 fw-semibold text-decoration-none d-inline-block">
+                    Научете повече 
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> 
+      </div>
+    </div>
+
+    <div class="container-xxl px-3 px-xl-4 py-4">
+      <div class="row align-items-center g-4 mb-4">
+        <div class="col-12 col-lg-7 text-center text-lg-start">
+          <h2 class="display-6 fw-bold text-dark mb-3">Вижте колко е лесно</h2>
+          <p class="mb-0">
+            Агенция за преводи <strong>DIVAS</strong> вече десет години помага на хората, 
+            говорещи чужди езици, да осъществяват успешна комуникация помежду си. 
+            Преводните услуги, които извършваме, са от и на езиците от четирите основни езикови групи.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card bg-success-subtle border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+            <div class="ratio ratio-4x3">
+              <img src="images/step1.webp" class="object-fit-cover" alt="Услуга">
+            </div>
+            <div class="card-body p-2 d-flex flex-column">
+              <p class="fw-bold text-dark mb-1 fs-5">Първа стъпка</p>
+              <p class="small mb-0">Изберете желаната услуга - превод, редакция или легализация.</p>
+              <div class="text-end mt-auto">
+                <i class="bi bi-arrow-right-short fs-4 text-success"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card bg-success-subtle border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+            <div class="ratio ratio-4x3">
+              <img src="images/step2.webp" class="object-fit-cover" alt="Обем">
+            </div>
+            <div class="card-body p-2 d-flex flex-column">
+              <p class="fw-bold text-dark mb-1 fs-5">Втора стъпка</p>
+              <p class="small mb-0">Посочете броя на страниците, които съдържа вашият документ.</p>
+              <div class="text-end mt-auto">
+                <i class="bi bi-arrow-right-short fs-4 text-success"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card bg-success-subtle border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+            <div class="ratio ratio-4x3">
+              <img src="images/step3.webp" class="object-fit-cover" alt="Езици">
+            </div>
+              <div class="card-body p-2 d-flex flex-column">
+                <p class="fw-bold text-dark mb-1 fs-5">Трета стъпка</p>
+                <p class="small mb-0">Изберете езиците, от и на които ще бъде направен преводът.</p>
+                <div class="text-end mt-auto">
+                  <i class="bi bi-arrow-right-short fs-4 text-success"></i>
+                </div>
+              </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card bg-success-subtle border-0 rounded-4 shadow-sm h-100 overflow-hidden">
+            <div class="ratio ratio-4x3">
+              <img src="images/step4.webp" class="object-fit-cover" alt="Вид на документа">
+            </div>
+            <div class="card-body p-2 d-flex flex-column">
+                <p class="fw-bold text-dark mb-1 fs-5">Четвърта стъпка</p>
+                <p class="small mb-0">Изберете вида на документа, който желаете да преведете.</p>
+                <div class="text-end mt-auto">
+                  <i class="bi bi-check-circle-fill fs-4 text-success"></i>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-xxl px-3 px-xl-4 mt-5 mb-5">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-6 text-center align-self-end order-2 order-lg-1">
+          <img src="images/Divas3.webp" alt="DIVAS" class="img-fluid">
+        </div>
+
+        <div class="col-12 col-lg-6 py-lg-5 text-center text-lg-start order-1 order-lg-2">
+          <h2 class="display-6 fw-bold mb-3 text-dark">Поръчай превод сега<br>и остани доволен</h2>
+          <p class="mb-4">
+            При нас можете да преведете и легализирате своята диплома, свидетелство за съдимост, 
+            академична справка и други документи, предназначени за ползване в страната и чужбина.
+          </p>
+          <a href="calculator.html" class="btn btn-success text-light fw-bold px-4 py-3 rounded-5 d-inline-flex gap-2">
+            Калкулирай своята цена
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="py-4 position-relative overflow-hidden">
+      <img src="images/fon.webp" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover z-0" alt="fonReviews">
+      <div class="container py-3 position-relative z-1">
+        <div class="text-center mb-4">
+          <h2 class="text-dark fw-bold">Отзиви на нашите клиенти</h2>
+        </div>
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row g-3 justify-content-center">
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                  <div class="card h-100 bg-white bg-opacity-75 border-success-subtle rounded-4 shadow-sm p-3">
+                    <div class="d-flex align-items-center mb-2">
+                      <img src="images/client-1.webp" class="rounded-circle object-fit-cover me-3" width="60" height="60" alt="Клиент">
+                    <div>
+                      <p class="text-dark fw-bold mb-0 fs-6">Вихра Мошева</p>
+                        <small class="text-muted">Превод на документи</small>
+                        <div class="text-warning small">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="d-flex gap-2 mt-2">
+                      <i class="bi bi-chat-right-quote fs-3 text-success opacity-50"></i>
+                      <p class="text-secondary fst-italic small mb-0">
+                        Бързо обслужване и професионално отношение. Документите ми бяха готови в срок. Препоръчвам!
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                  <div class="card h-100 bg-white bg-opacity-75 border-success-subtle rounded-4 shadow-sm p-3">
+                    <div class="d-flex align-items-center mb-2">
+                      <img src="images/client-2.webp" class="rounded-circle object-fit-cover me-3" width="60" height="60" alt="Клиент">
+                      <div>
+                        <p class="text-dark fw-bold mb-0 fs-6">Йоанна Петрова</p>
+                        <small class="text-muted">Легализация</small>
+                        <div class="text-warning small">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex gap-2 mt-2">
+                      <i class="bi bi-chat-right-quote fs-3 text-success opacity-50"></i>
+                      <p class="text-secondary fst-italic small mb-0">
+                        Обясниха ми подробно какви документи са необходими и ми съдействаха през целия процес. Много добро отношение!
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                  <div class="card h-100 bg-white bg-opacity-75 border-success-subtle rounded-4 shadow-sm p-3">
+                    <div class="d-flex align-items-center mb-2">
+                      <img src="images/client-4.webp" class="rounded-circle object-fit-cover me-3" width="60" height="60" alt="Клиент">
+                      <div>
+                        <p class="text-dark fw-bold mb-0 fs-6">Филип Попов</p>
+                        <small class="text-muted">Бизнес преводи</small>
+                        <div class="text-warning small">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex gap-2 mt-2">
+                      <i class="bi bi-chat-right-quote fs-3 text-success opacity-50"></i>
+                      <p class="text-secondary fst-italic small mb-0">
+                        Отлично качество на преводите и внимание към всеки детайл. Бих използвал услугите отново.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row g-3 justify-content-center">
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                  <div class="card h-100 bg-white bg-opacity-75 border-success-subtle rounded-4 shadow-sm p-3">
+                    <div class="d-flex align-items-center mb-2">
+                      <img src="images/client-3.webp" class="rounded-circle object-fit-cover me-3" width="60" height="60" alt="Клиент">
+                      <div>
+                        <p class="text-dark fw-bold mb-0 fs-6">Цвети Петрова</p>
+                        <small class="text-muted">Превод на диплома</small>
+                        <div class="text-warning small">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex gap-2 mt-2">
+                      <i class="bi bi-chat-right-quote fs-3 text-success opacity-50"></i>
+                      <p class="text-secondary fst-italic small mb-0">
+                        Имах нужда от превод на дипломата си за кандидатстване в чужбина. Всичко беше готово навреме, без излишно чакане.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                  <div class="card h-100 bg-white bg-opacity-75 border-success-subtle rounded-4 shadow-sm p-3">
+                    <div class="d-flex align-items-center mb-2">
+                      <img src="images/client-5.webp" class="rounded-circle object-fit-cover me-3" width="60" height="60" alt="Клиент">
+                      <div>
+                        <p class="text-dark fw-bold mb-0 fs-6">Даниел Караколев</p>
+                        <small class="text-muted">Експресен превод</small>
+                        <div class="text-warning small">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex gap-2 mt-2">
+                      <i class="bi bi-chat-right-quote fs-3 text-success opacity-50"></i>
+                      <p class="text-secondary fst-italic small mb-0">
+                        Имах спешна нужда от превод на документи. Реагираха изключително бързо и спазиха уговорения срок.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                  <div class="card h-100 bg-white bg-opacity-75 border-success-subtle rounded-4 shadow-sm p-3">
+                    <div class="d-flex align-items-center mb-2">
+                      <img src="images/client-6.webp" class="rounded-circle object-fit-cover me-3" width="60" height="60" alt="Клиент">
+                      <div>
+                        <p class="text-dark fw-bold mb-0 fs-6">Борил Христов</p>
+                        <small class="text-muted d-block lh-sm">Превод на медицински документи</small>
+                        <div class="text-warning small">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex gap-2 mt-2">
+                      <i class="bi bi-chat-right-quote fs-3 text-success opacity-50"></i>
+                      <p class="text-secondary fst-italic small mb-0">
+                        Всичко мина лесно и без излишни усложнения. Цените са разумни, а обслужването е на високо ниво.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+            <div class="d-flex justify-content-center gap-2 mt-3">
+              <button class="btn btn-success rounded-circle" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <i class="bi bi-chevron-left fs-5"></i>
+              </button>
+              <button class="btn btn-success rounded-circle" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <i class="bi bi-chevron-right fs-5"></i>
+              </button>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="text-white pt-2 pb-2 bgcolor2">
+      <div class="container-xxl px-3 px-xl-4">
+        <div class="row g-4 py-4 text-center text-lg-start">
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="index.html">
+              <img src="images/logo3.webp" alt="DIVAS" class="img-fluid w-75 mb-4">
+            </a>
+            <div class="d-flex gap-4 fs-4 justify-content-center justify-content-lg-start ms-lg-5 social-icons">
+             <a href="#" class="text-white">
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a href="#" class="text-white">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="#" class="text-white">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-2">
+            <p class="mb-4 fs-5 colortext3">Информация</p>
+            <ul class="list-unstyled d-flex flex-column gap-3">
+              <li>
+                <a href="service.html" class="text-white text-decoration-none">Услуги</a>
+              </li>
+              <li>
+                <a href="price.html" class="text-white text-decoration-none">Цени</a>
+              </li>
+              <li>
+                <a href="calculator.html" class="text-white text-decoration-none">Калкулатор</a>
+              </li>
+              <li>
+                <a href="about.html" class="text-white text-decoration-none">За нас</a>
+              </li>
+              <li>
+                <a href="contact.html" class="text-white text-decoration-none">Контакти</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-2">
+            <p class="mb-4 fs-5 colortext3">Работно време</p>
+            <ul class="list-unstyled d-flex flex-column gap-3">
+              <li>
+                <p class="fw-bold">Понеделник - Петък<br>
+                <span class="fw-light">09:00 - 18:00 ч.</span></p>
+              </li>
+              <li>
+                <p class="fw-bold">Събота - Неделя<br>
+                <span class="fw-light">Почивни дни</span></p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-5">
+            <div class="row g-3 justify-content-center">
+              <div class="col-12 col-sm-6 col-md-5 col-lg-6">
+                <div class="card h-100 border-0 rounded-4 shadow-sm text-center p-3">
+                  <p class="fw-bold text-success mb-3 fs-6">Имате въпрос?</p>
+                  <i class="bi bi-chat-dots display-4 text-success mb-3"></i>
+                  <p class="small text-dark">
+                    Задайте въпрос или споделете вашите впечатления. Вашето мнение е ценно за нас.
+                  </p>
+                  <a href="online-zayavka.html" class=" btn btn-success text-light fw-bold small text-decoration-none mt-auto">
+                    Направи запитване
+                  </a>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6 col-md-5 col-lg-6">
+                <div class="card h-100 border-0 rounded-4 shadow-sm text-center p-3">
+                  <p class="fw-bold text-success mb-3 fs-6">Свържете се с нас:</p>
+                  <i class="bi bi-telephone-outbound display-4 text-success mb-3"></i>
+                  <p class="small text-dark mb-2">Можете да ни намерите за информация и консултация на телефон:</p>
+                  <a href="#" class="fw-bold text-dark text-decoration-none mt-2">0700 13 009</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-top border-light mt-2 pt-2 d-flex justify-content-between align-items-center">
+          <p class="fw-bolder small mb-0">&copy; 2026 DIVAS - Варна - Всички права запазени</p>
+          <a href="#" class="text-white fs-3">
+            <i class="bi bi-arrow-up-circle"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  </body>
+</html>
